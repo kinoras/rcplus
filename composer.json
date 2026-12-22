@@ -2,6 +2,7 @@
     "name": "kinoras/rcplus",
     "type": "roundcube-plugin",
     "description": "Roundcube Gravatar integration & spam mail warning",
+    "homepage": "https://www.github.com/kinoras/rcplus"
     "license": "MIT",
     "version": "0.5.0",
     "authors": [
